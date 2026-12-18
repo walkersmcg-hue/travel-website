@@ -1,32 +1,26 @@
-# Waypoint Travel
+# Paladar: Havana's Private Kitchens
 
-A responsive travel website built with plain HTML, CSS and JavaScript, hosted on GitHub Pages.
+A research website on Cuba's *paladares* (family-run private restaurants), built with plain HTML, CSS and JavaScript and hosted on GitHub Pages.
 
 **Live site:** https://walkersmcg-hue.github.io/travel-website/
 
 ## Pages
 
-| Page | What it does |
+| Page | What it covers |
 | --- | --- |
-| `index.html` | Home page with hero search, featured destinations, features, testimonials and a newsletter sign-up |
-| `destinations.html` | All 12 destinations, filterable by region and trip style, searchable and sortable, with a details pop-up for each |
-| `plan.html` | Trip budget calculator and a packing checklist that saves in the browser (localStorage) |
-| `contact.html` | Contact form with client-side validation and an FAQ |
+| `index.html` | What a paladar is, then vs. now, and the thesis |
+| `history.html` | Filterable timeline from 1968 to 2016, plus owners' stories |
+| `debate.html` | Four readings of Cuban entrepreneurship, tourism, the "two embargoes", a poll and discussion questions |
+| `visit.html` | A traveller's guide to eating at a paladar |
+| `sources.html` | Research topic, thesis and six annotated sources |
 
 ## Structure
 
 ```
-css/style.css        all styles (responsive, mobile menu below 720px)
-js/data.js           destination data used across pages
-js/main.js           shared nav, scroll animations, cards and detail pop-up
-js/home.js           home page logic
-js/destinations.js   filtering, search and sorting
-js/planner.js        budget calculator and packing list
-js/contact.js        contact form validation
+css/style.css   all styles (responsive, mobile menu below 720px)
+js/main.js      mobile nav, scroll animations, timeline filter, poll
 ```
 
 ## Run locally
 
 Open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.
-
-Photos are loaded from Unsplash; each card has a colour gradient fallback if an image can't load.
