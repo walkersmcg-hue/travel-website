@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waypoint Travel | Discover your next adventure</title>
+  <meta name="description" content="Discover hand-picked travel destinations, honest budgets and trip planning tools.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="index.html">Way<span>point</span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="plan.html">Plan a Trip</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="eyebrow" style="color:#fde68a">Your next adventure starts here</span>
+        <h1>Find the places that stay with you.</h1>
+        <p>From neon-lit Tokyo to the quiet peaks of Machu Picchu, discover destinations worth the journey and plan every detail in one place.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="destinations.html">Explore destinations</a>
+          <a class="btn btn-outline" href="plan.html">Plan a trip</a>
+        </div>
+        <form class="hero-search" action="destinations.html" method="get" role="search">
+          <label for="hero-q" class="skip-link">Search destinations</label>
+          <input id="hero-q" name="q" type="search" placeholder="Where do you want to go?">
+          <button class="btn btn-primary" type="submit">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container stats reveal">
+        <div class="stat"><strong>12</strong><span>Featured destinations</span></div>
+        <div class="stat"><strong>6</strong><span>Continents covered</span></div>
+        <div class="stat"><strong>4.8★</strong><span>Average traveller rating</span></div>
+        <div class="stat"><strong>$70+</strong><span>Daily budgets from</span></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Trending now</span>
+          <h2>Featured destinations</h2>
+          <p>Our travellers' favourite places this season. Tap any card for the best time to go, a daily budget and the must-do highlights.</p>
+        </div>
+        <div class="grid" id="featured-grid"></div>
+        <p style="text-align:center;margin-top:40px"><a class="btn btn-ghost" href="destinations.html">See all destinations</a></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Why Waypoint</span>
+          <h2>Travel smarter, not harder</h2>
+        </div>
+        <div class="features">
+          <div class="feature reveal">
+            <div class="icon" aria-hidden="true">🗺️</div>
+            <h3>Curated guides</h3>
+            <p>Every destination comes with the highlights that matter and the best season to visit, so you skip the guesswork.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="icon" aria-hidden="true">💰</div>
+            <h3>Honest budgets</h3>
+            <p>Our trip planner estimates your total cost for flights, stays and daily spending before you book a thing.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="icon" aria-hidden="true">🎒</div>
+            <h3>Pack with confidence</h3>
+            <p>A packing checklist that remembers what you've ticked off, right in your browser.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Traveller stories</span>
+          <h2>What our explorers say</h2>
+        </div>
+        <div class="testimonials">
+          <blockquote class="quote reveal">
+            <p>"The budget planner was spot on for our Bali trip. We came home with money to spare."</p>
+            <cite>Maya R.</cite>
+          </blockquote>
+          <blockquote class="quote reveal">
+            <p>"I finally saw the Northern Lights thanks to the timing tips for Reykjavík. Unreal."</p>
+            <cite>Daniel K.</cite>
+          </blockquote>
+          <blockquote class="quote reveal">
+            <p>"Simple, beautiful and actually useful. The packing list saved me from forgetting my charger again."</p>
+            <cite>Priya S.</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <h2>Get travel inspiration in your inbox</h2>
+          <p>One email a month with new destinations, deals and tips. No spam, ever.</p>
+          <form data-newsletter novalidate>
+            <label for="nl-email" class="skip-link">Email address</label>
+            <input id="nl-email" type="email" placeholder="you@example.com" required>
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+          <p class="form-note" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html">Way<span>point</span></a>
+          <p style="margin-top:12px;max-width:340px">Hand-picked destinations, honest budgets and simple tools to help you plan the trip you keep dreaming about.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="plan.html">Trip planner</a></li>
+            <li><a href="plan.html#packing">Packing list</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="contact.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; <span data-year></span> Waypoint Travel. A student project built for GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations | Waypoint Travel</title>
+  <meta name="description" content="Browse and filter travel destinations by region, trip style and budget.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="index.html">Way<span>point</span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html" class="active" aria-current="page">Destinations</a></li>
+        <li><a href="plan.html">Plan a Trip</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" style="--hero-img:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1800&q=70')">
+      <div class="container">
+        <h1>Destinations</h1>
+        <p>Twelve places we love, from city breaks to beaches to big adventures. Filter by region or trip style, or search by name.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters">
+          <div class="chips" role="group" aria-label="Filter by region" id="region-chips"></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <label for="type-filter" class="skip-link">Trip style</label>
+            <select id="type-filter">
+              <option value="All">All trip styles</option>
+              <option>City</option>
+              <option>Beach</option>
+              <option>Adventure</option>
+            </select>
+            <label for="sort" class="skip-link">Sort</label>
+            <select id="sort">
+              <option value="rating">Top rated</option>
+              <option value="budget-asc">Budget: low to high</option>
+              <option value="budget-desc">Budget: high to low</option>
+              <option value="name">Name A–Z</option>
+            </select>
+            <label for="search" class="skip-link">Search</label>
+            <input id="search" type="search" placeholder="Search destinations">
+          </div>
+        </div>
+        <p id="result-count" style="color:var(--muted);margin-bottom:16px" aria-live="polite"></p>
+        <div class="grid" id="destination-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html">Way<span>point</span></a>
+          <p style="margin-top:12px;max-width:340px">Hand-picked destinations, honest budgets and simple tools to help you plan the trip you keep dreaming about.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="plan.html">Trip planner</a></li>
+            <li><a href="plan.html#packing">Packing list</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="contact.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; <span data-year></span> Waypoint Travel. A student project built for GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/destinations.js"></script>
+</body>
+</html>
