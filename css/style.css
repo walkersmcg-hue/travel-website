@@ -28,6 +28,8 @@ h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; line-height: 1.2; 
 
 img { max-width: 100%; display: block; }
 
+[hidden] { display: none !important; }
+
 a { color: var(--brand); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
